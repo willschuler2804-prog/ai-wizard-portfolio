@@ -7,6 +7,7 @@ This repo is Will's hands-on path from AI fundamentals to agentic engineering, r
 - `README.md`: overview and the project table (number, name, status)
 - `learning-log.md`: notes on what was learned, under a heading per month and unit (e.g. `## 2026-12 Unit 1`)
 - `projects/NN-name/`: one folder per project (`projects/` is created with the first project)
+- `tools/`: small helper scripts for the repo, not portfolio projects
 
 ## Project conventions
 
